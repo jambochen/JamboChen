@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="3,580 commits. Busiest hour is 21:00, active on 50 days in the past year.">
+<style>text{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;font-size:12px;fill:#59616b}.n{font-size:28px;font-weight:600;fill:#16191d}.u{font-size:14px;fill:#16191d}.k{fill:#16191d;font-size:13px}.v{font-variant-numeric:tabular-nums}</style>
+<rect width="400" height="3" fill="#16191d"/>
+<text x="0" y="40"><tspan class="n">3,580</tspan><tspan class="u" dx="7">commits</tspan></text>
+<text x="0" y="66">Days I committed in each hour, past year (UTC+8)</text>
+<rect x="2.0" y="134.9" width="12.7" height="105.1" fill="#2a3a9c"/>
+<rect x="18.7" y="152.0" width="12.7" height="88.0" fill="#2a3a9c"/>
+<rect x="35.3" y="166.2" width="12.7" height="73.8" fill="#2a3a9c"/>
+<rect x="52.0" y="197.4" width="12.7" height="42.6" fill="#2a3a9c"/>
+<rect x="68.7" y="194.6" width="12.7" height="45.4" fill="#2a3a9c"/>
+<rect x="85.3" y="197.4" width="12.7" height="42.6" fill="#2a3a9c"/>
+<rect x="102.0" y="223.0" width="12.7" height="17.0" fill="#2a3a9c"/>
+<rect x="118.7" y="234.3" width="12.7" height="5.7" fill="#2a3a9c"/>
+<rect x="135.3" y="200.2" width="12.7" height="39.8" fill="#2a3a9c"/>
+<rect x="152.0" y="194.6" width="12.7" height="45.4" fill="#2a3a9c"/>
+<rect x="168.7" y="177.5" width="12.7" height="62.5" fill="#2a3a9c"/>
+<rect x="185.3" y="197.4" width="12.7" height="42.6" fill="#2a3a9c"/>
+<rect x="202.0" y="166.2" width="12.7" height="73.8" fill="#2a3a9c"/>
+<rect x="218.7" y="143.4" width="12.7" height="96.6" fill="#2a3a9c"/>
+<rect x="235.3" y="143.4" width="12.7" height="96.6" fill="#2a3a9c"/>
+<rect x="252.0" y="134.9" width="12.7" height="105.1" fill="#2a3a9c"/>
+<rect x="268.7" y="132.1" width="12.7" height="107.9" fill="#2a3a9c"/>
+<rect x="285.3" y="194.6" width="12.7" height="45.4" fill="#2a3a9c"/>
+<rect x="302.0" y="169.0" width="12.7" height="71.0" fill="#2a3a9c"/>
+<rect x="318.7" y="129.2" width="12.7" height="110.8" fill="#2a3a9c"/>
+<rect x="335.3" y="112.2" width="12.7" height="127.8" fill="#2a3a9c"/>
+<rect x="352.0" y="98.0" width="12.7" height="142.0" fill="#2a3a9c"/>
+<rect x="368.7" y="140.6" width="12.7" height="99.4" fill="#2a3a9c"/>
+<rect x="385.3" y="149.1" width="12.7" height="90.9" fill="#2a3a9c"/>
+<text class="k" x="358.3" y="91" text-anchor="middle">50 days</text>
+<path d="M0 240.5H400" stroke="#c6ccd3"/>
+<text class="v" x="8.3" y="258" text-anchor="middle">00</text>
+<text class="v" x="108.3" y="258" text-anchor="middle">06</text>
+<text class="v" x="208.3" y="258" text-anchor="middle">12</text>
+<text class="v" x="308.3" y="258" text-anchor="middle">18</text>
+<text class="v" x="391.7" y="258" text-anchor="middle">23</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="159 pull requests. Lines added by language: Go 41.2%, TypeScript 35.0%, Python 11.1%, SQL 3.0%, Typst 2.2%, Protobuf 1.9%, Other 5.6%.">
+<style>text{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;font-size:12px;fill:#59616b}.n{font-size:28px;font-weight:600;fill:#16191d}.u{font-size:14px;fill:#16191d}.k{fill:#16191d;font-size:13px}.v{font-variant-numeric:tabular-nums}</style>
+<rect width="400" height="3" fill="#16191d"/>
+<text x="0" y="40"><tspan class="n">159</tspan><tspan class="u" dx="7">pull requests</tspan></text>
+<text x="0" y="66">Lines I added by language, past year</text>
+<text class="k" x="0" y="103">Go</text><rect x="86" y="92" width="266.0" height="14" fill="#2a3a9c"/><text class="v" x="359.0" y="103">41.2%</text>
+<text class="k" x="0" y="128">TypeScript</text><rect x="86" y="117" width="226.2" height="14" fill="#2a3a9c"/><text class="v" x="319.2" y="128">35.0%</text>
+<text class="k" x="0" y="153">Python</text><rect x="86" y="142" width="71.8" height="14" fill="#2a3a9c"/><text class="v" x="164.8" y="153">11.1%</text>
+<text class="k" x="0" y="178">SQL</text><rect x="86" y="167" width="19.2" height="14" fill="#2a3a9c"/><text class="v" x="112.2" y="178">3.0%</text>
+<text class="k" x="0" y="203">Typst</text><rect x="86" y="192" width="14.2" height="14" fill="#2a3a9c"/><text class="v" x="107.2" y="203">2.2%</text>
+<text class="k" x="0" y="228">Protobuf</text><rect x="86" y="217" width="12.5" height="14" fill="#2a3a9c"/><text class="v" x="105.5" y="228">1.9%</text>
+<text class="k" x="0" y="253">Other</text><rect x="86" y="242" width="36.4" height="14" fill="#2a3a9c"/><text class="v" x="129.4" y="253">5.6%</text>
+<path d="M85.5 86V262" stroke="#c6ccd3"/>
+</svg>

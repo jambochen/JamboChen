@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="159 pull requests. Lines added by language: Go 38.9%, TypeScript 33.0%, Python 10.7%, Rust 6.2%, SQL 3.0%, Typst 2.1%, Other 6.1%.">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="268" viewBox="0 0 400 268" role="img" aria-label="159 pull requests. Lines added by language: Go 38.7%, TypeScript 32.8%, Python 10.7%, Rust 6.3%, SQL 3.1%, Astro 2.1%, Other 6.4%.">
 <style>text{font-family:system-ui,-apple-system,"Segoe UI","Noto Sans",sans-serif;font-size:12px;fill:#8d96a0}.n{font-size:28px;font-weight:600;fill:#dde1e6}.u{font-size:14px;fill:#dde1e6}.k{fill:#dde1e6;font-size:13px}.v{font-variant-numeric:tabular-nums}</style>
 <rect width="400" height="3" fill="#dde1e6"/>
 <text x="0" y="40"><tspan class="n">159</tspan><tspan class="u" dx="7">pull requests</tspan></text>
 <text x="0" y="66">Lines I added by language, past year</text>
-<text class="k" x="0" y="103">Go</text><rect x="86" y="92" width="266.0" height="14" fill="#a3b0ff"/><text class="v" x="359.0" y="103">38.9%</text>
-<text class="k" x="0" y="128">TypeScript</text><rect x="86" y="117" width="226.1" height="14" fill="#a3b0ff"/><text class="v" x="319.1" y="128">33.0%</text>
-<text class="k" x="0" y="153">Python</text><rect x="86" y="142" width="73.3" height="14" fill="#a3b0ff"/><text class="v" x="166.3" y="153">10.7%</text>
-<text class="k" x="0" y="178">Rust</text><rect x="86" y="167" width="42.3" height="14" fill="#a3b0ff"/><text class="v" x="135.3" y="178">6.2%</text>
-<text class="k" x="0" y="203">SQL</text><rect x="86" y="192" width="20.5" height="14" fill="#a3b0ff"/><text class="v" x="113.5" y="203">3.0%</text>
-<text class="k" x="0" y="228">Typst</text><rect x="86" y="217" width="14.5" height="14" fill="#a3b0ff"/><text class="v" x="107.5" y="228">2.1%</text>
-<text class="k" x="0" y="253">Other</text><rect x="86" y="242" width="41.5" height="14" fill="#a3b0ff"/><text class="v" x="134.5" y="253">6.1%</text>
+<text class="k" x="0" y="103">Go</text><rect x="86" y="92" width="266.0" height="14" fill="#a3b0ff"/><text class="v" x="359.0" y="103">38.7%</text>
+<text class="k" x="0" y="128">TypeScript</text><rect x="86" y="117" width="225.3" height="14" fill="#a3b0ff"/><text class="v" x="318.3" y="128">32.8%</text>
+<text class="k" x="0" y="153">Python</text><rect x="86" y="142" width="73.4" height="14" fill="#a3b0ff"/><text class="v" x="166.4" y="153">10.7%</text>
+<text class="k" x="0" y="178">Rust</text><rect x="86" y="167" width="43.2" height="14" fill="#a3b0ff"/><text class="v" x="136.2" y="178">6.3%</text>
+<text class="k" x="0" y="203">SQL</text><rect x="86" y="192" width="21.2" height="14" fill="#a3b0ff"/><text class="v" x="114.2" y="203">3.1%</text>
+<text class="k" x="0" y="228">Astro</text><rect x="86" y="217" width="14.5" height="14" fill="#a3b0ff"/><text class="v" x="107.5" y="228">2.1%</text>
+<text class="k" x="0" y="253">Other</text><rect x="86" y="242" width="43.8" height="14" fill="#a3b0ff"/><text class="v" x="136.8" y="253">6.4%</text>
 <path d="M85.5 86V262" stroke="#2e353c"/>
 </svg>
